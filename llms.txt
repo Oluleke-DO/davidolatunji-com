@@ -6,7 +6,7 @@
 - **Name:** Oluleke (David) Olatunji
 - **Current Role:** Chief Information Security Officer & Data Protection Officer, The Alternative Bank Limited (AltBank), Lagos (Aug 2025 – Present)
 - **Advisory Practice:** Founder & Principal Advisor, Aegis Intel Limited (Feb 2023 – Present)
-- **Location / Time Zone:** Lagos, Nigeria (WAT / UTC+1) — Open to international remote Group/Enterprise CISO leadership and Board/vCISO advisory
+- **Location / Time Zone:** Lagos, Nigeria (WAT / UTC+1)
 - **Executive Email:** oluleke@davidolatunji.com
 - **Advisory Email:** oluleke@aegisintel.com.ng
 - **Phone:** +234 901 222 0156
@@ -23,8 +23,14 @@
 - **Oct 2018 – Dec 2019:** Information Security Governance Officer, The Nigerian Stock Exchange, Lagos. (ISO 27001:2013, OWASP, NIST).
 - **Dec 2008 – Oct 2018:** Guaranty Trust Bank Plc (GTBank), Lagos — InfoSec Officer (IT & Cyber Risk), InfoSec Officer (ISMS & Incident Management: ransomware IR, 30% compromised-credential reduction), Electronic Fraud Investigator (80%+ internet-banking fraud reduction), Internal Control Officer (60%+ excess-charge loss reduction).
 
-## Open-Source Engineering
+## Open-Source Engineering & Public Initiatives
 - **Quantivis:** https://oluleke-do.github.io/quantivis/ (Source: https://github.com/Oluleke-DO/quantivis) — Open-source, 100% client-side Cyber Investment Intelligence tool (FAIR + Monte Carlo simulation + CapEx/OpEx TCO & ROSI modeling).
+- **Securing Lagos Business — SME Cybersecurity Toolkit:** Practical cybersecurity assessment toolkit and implementation guide built for SMEs in Lagos State.
+
+## Speaking & Industry Leadership
+- **GITEX:** Speaker/panelist on enterprise cybersecurity resilience and digital trust.
+- **Africa Fintech Forum (Lagos):** Featured speaker on cybersecurity leadership in digital banking and financial services.
+- **CCISONFI:** Research Committee Lead, Committee of CISOs of Nigerian Financial Institutions.
 
 ## Certifications & Education
 - **Certifications:** CISSP, CCSP, C|CISO, CISA, CDPO, PECB ISO/IEC 27001 Lead Auditor, PECB ISO/IEC 31000 Lead Risk Manager, ISO/IEC 27032 Lead Cybersecurity Manager, COBIT Foundation, CCNA Cyber Ops, IBM Security Intelligence Mastery.
