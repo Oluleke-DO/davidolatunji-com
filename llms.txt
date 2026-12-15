@@ -25,7 +25,7 @@
 
 ## Open-Source Engineering & Public Initiatives
 - **Quantivis:** https://oluleke-do.github.io/quantivis/ (Source: https://github.com/Oluleke-DO/quantivis) — Open-source, 100% client-side Cyber Investment Intelligence tool (FAIR + Monte Carlo simulation + CapEx/OpEx TCO & ROSI modeling).
-- **Securing Lagos Business — SME Cybersecurity Toolkit:** Practical cybersecurity assessment toolkit and implementation guide built for SMEs in Lagos State.
+- **Securing Lagos Business — SME Cybersecurity Toolkit:** https://aegisintel.com.ng/sme-toolkit.html — Practical cybersecurity assessment toolkit and implementation guide built for SMEs in Lagos State.
 
 ## Speaking & Industry Leadership
 - **GITEX:** Speaker/panelist on enterprise cybersecurity resilience and digital trust.
