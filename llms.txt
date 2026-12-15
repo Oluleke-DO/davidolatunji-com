@@ -11,7 +11,7 @@
 - **Advisory Email:** oluleke@aegisintel.com.ng
 - **Phone:** +234 901 222 0156
 - **LinkedIn:** https://www.linkedin.com/in/olulekeolatunji/
-- **GitHub (Quantivis):** https://github.com/Oluleke-DO/quantivis
+- **Quantivis (Live App):** https://oluleke-do.github.io/quantivis/
 
 ## Verified Career Timeline
 - **Aug 2025 – Present:** Chief Information Security Officer & Data Protection Officer, The Alternative Bank Limited (AltBank), Lagos. (35–45% estimated reduction in cyber incident frequency/losses; led governance & remediation of 60 Red Team findings across 22 assets).
@@ -24,7 +24,7 @@
 - **Dec 2008 – Oct 2018:** Guaranty Trust Bank Plc (GTBank), Lagos — InfoSec Officer (IT & Cyber Risk), InfoSec Officer (ISMS & Incident Management: ransomware IR, 30% compromised-credential reduction), Electronic Fraud Investigator (80%+ internet-banking fraud reduction), Internal Control Officer (60%+ excess-charge loss reduction).
 
 ## Open-Source Engineering
-- **Quantivis:** https://github.com/Oluleke-DO/quantivis — Open-source, 100% client-side Cyber Investment Intelligence tool (FAIR + Monte Carlo simulation + CapEx/OpEx TCO & ROSI modeling).
+- **Quantivis:** https://oluleke-do.github.io/quantivis/ (Source: https://github.com/Oluleke-DO/quantivis) — Open-source, 100% client-side Cyber Investment Intelligence tool (FAIR + Monte Carlo simulation + CapEx/OpEx TCO & ROSI modeling).
 
 ## Certifications & Education
 - **Certifications:** CISSP, CCSP, C|CISO, CISA, CDPO, PECB ISO/IEC 27001 Lead Auditor, PECB ISO/IEC 31000 Lead Risk Manager, ISO/IEC 27032 Lead Cybersecurity Manager, COBIT Foundation, CCNA Cyber Ops, IBM Security Intelligence Mastery.
